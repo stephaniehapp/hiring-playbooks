@@ -4,6 +4,17 @@
 
 [Launch the demo](https://stephaniehapp.github.io/hiring-playbooks/) · [Full portfolio](https://stephaniehapp.github.io/) · Part of my [AI Talent Lab](https://github.com/stephaniehapp)
 
+![Screenshot of the demo](screenshot.png)
+
+## At a glance
+
+| | |
+|---|---|
+| **My role** | Wrote and built all three playbook sites |
+| **Who uses it** | Hiring managers, interviewers and the talent team |
+| **Impact** | One shared hiring standard, plus the foundation for a Hiring Manager Certification |
+| **Status** | Live internally |
+
 ## The problem
 
 Tools only work when everyone knows how to use them. Hiring managers, interviewers and the talent team each needed one clear place to learn how we hire.
